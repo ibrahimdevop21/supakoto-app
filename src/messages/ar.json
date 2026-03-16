@@ -1,0 +1,100 @@
+{
+  "common": {
+    "app_name": "سوباكوتو",
+    "tagline": "المدرسة اليابانية لأفلام الحماية",
+    "loading": "جاري التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "back": "رجوع",
+    "next": "التالي",
+    "confirm": "تأكيد",
+    "edit": "تعديل",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "sign_in": "تسجيل الدخول",
+    "sign_up": "إنشاء حساب",
+    "sign_in_with_google": "المتابعة مع جوجل",
+    "sign_in_with_email": "المتابعة بالبريد الإلكتروني",
+    "email_placeholder": "بريدك@الإلكتروني.com",
+    "magic_link_sent": "تحقق من بريدك — أرسلنا لك رابط تسجيل الدخول.",
+    "welcome_back": "مرحباً بعودتك",
+    "new_account": "جديد في سوباكوتو؟",
+    "have_account": "لديك حساب بالفعل؟"
+  },
+  "nav": {
+    "dashboard": "الرئيسية",
+    "my_cars": "سياراتي",
+    "book": "احجز خدمة",
+    "history": "سجل الخدمات",
+    "loyalty": "نقاطي",
+    "referrals": "الإحالات",
+    "profile": "الملف الشخصي"
+  },
+  "dashboard": {
+    "greeting": "مرحباً، {name}",
+    "points_balance": "رصيد النقاط",
+    "tier": "المستوى",
+    "next_tier": "نقطة للوصول إلى {tier}",
+    "book_now": "احجز خدمة",
+    "refer_friend": "أحل صديقاً",
+    "recent_activity": "النشاط الأخير",
+    "upcoming": "الموعد القادم"
+  },
+  "loyalty": {
+    "points": "نقطة",
+    "tier_bronze": "برونزي",
+    "tier_silver": "فضي",
+    "tier_gold": "ذهبي",
+    "tier_platinum": "بلاتيني",
+    "earn_rate": "اكسب نقطة واحدة لكل جنيه تنفقه",
+    "redeem_service": "استبدل بخدمة",
+    "redeem_cash": "استبدل بكاش",
+    "referral_bonus": "مكافأة الإحالة",
+    "history": "سجل النقاط",
+    "earned": "مكتسبة",
+    "redeemed": "مستبدلة",
+    "expires": "تنتهي"
+  },
+  "referral": {
+    "title": "أحل واكسب",
+    "subtitle": "شارك رابطك. اكسب ٢٠٠٠ نقطة لكل صديق يكمل خدمته الأولى.",
+    "your_link": "رابط الإحالة الخاص بك",
+    "copy_link": "نسخ الرابط",
+    "copied": "تم النسخ!",
+    "share_whatsapp": "مشاركة عبر واتساب",
+    "your_referrals": "إحالاتك",
+    "pending": "في الانتظار",
+    "confirmed": "مؤكدة",
+    "earned_so_far": "المكتسب من الإحالات"
+  },
+  "booking": {
+    "title": "احجز خدمة",
+    "select_service": "اختر الخدمة",
+    "select_car": "اختر سيارتك",
+    "select_branch": "اختر الفرع",
+    "select_date": "اختر التاريخ والوقت",
+    "notes": "ملاحظات إضافية",
+    "notes_placeholder": "أي طلبات خاصة؟",
+    "confirm_booking": "تأكيد الحجز",
+    "booking_confirmed": "تم تأكيد الحجز!",
+    "we_will_contact": "سيتواصل معك فريقنا لتأكيد الموعد."
+  },
+  "profile": {
+    "title": "ملفي الشخصي",
+    "personal_info": "المعلومات الشخصية",
+    "full_name": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "preferred_lang": "اللغة المفضلة",
+    "my_cars": "سياراتي",
+    "add_car": "إضافة سيارة",
+    "car_make": "الماركة",
+    "car_model": "الموديل",
+    "car_year": "السنة",
+    "car_color": "اللون",
+    "car_plate": "رقم اللوحة",
+    "save_car": "حفظ السيارة",
+    "delete_car": "حذف السيارة"
+  }
+}

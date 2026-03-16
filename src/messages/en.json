@@ -1,0 +1,100 @@
+{
+  "common": {
+    "app_name": "SupaKoto",
+    "tagline": "The Japanese School of Protection Films",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "logout": "Sign Out"
+  },
+  "auth": {
+    "sign_in": "Sign In",
+    "sign_up": "Create Account",
+    "sign_in_with_google": "Continue with Google",
+    "sign_in_with_email": "Continue with Email",
+    "email_placeholder": "your@email.com",
+    "magic_link_sent": "Check your inbox — we sent you a sign-in link.",
+    "welcome_back": "Welcome back",
+    "new_account": "New to SupaKoto?",
+    "have_account": "Already have an account?"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "my_cars": "My Cars",
+    "book": "Book a Service",
+    "history": "Service History",
+    "loyalty": "My Points",
+    "referrals": "Referrals",
+    "profile": "Profile"
+  },
+  "dashboard": {
+    "greeting": "Hello, {name}",
+    "points_balance": "Points Balance",
+    "tier": "Tier",
+    "next_tier": "points to {tier}",
+    "book_now": "Book a Service",
+    "refer_friend": "Refer a Friend",
+    "recent_activity": "Recent Activity",
+    "upcoming": "Upcoming Appointment"
+  },
+  "loyalty": {
+    "points": "Points",
+    "tier_bronze": "Bronze",
+    "tier_silver": "Silver",
+    "tier_gold": "Gold",
+    "tier_platinum": "Platinum",
+    "earn_rate": "Earn 1 point per 1 EGP spent",
+    "redeem_service": "Redeem for Services",
+    "redeem_cash": "Redeem for Cash",
+    "referral_bonus": "Referral Bonus",
+    "history": "Points History",
+    "earned": "Earned",
+    "redeemed": "Redeemed",
+    "expires": "Expires"
+  },
+  "referral": {
+    "title": "Refer & Earn",
+    "subtitle": "Share your link. Earn 2,000 points for every friend who completes their first service.",
+    "your_link": "Your Referral Link",
+    "copy_link": "Copy Link",
+    "copied": "Copied!",
+    "share_whatsapp": "Share on WhatsApp",
+    "your_referrals": "Your Referrals",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "earned_so_far": "Earned from Referrals"
+  },
+  "booking": {
+    "title": "Book a Service",
+    "select_service": "Select Service",
+    "select_car": "Select Your Car",
+    "select_branch": "Select Branch",
+    "select_date": "Select Date & Time",
+    "notes": "Additional Notes",
+    "notes_placeholder": "Any special requests?",
+    "confirm_booking": "Confirm Booking",
+    "booking_confirmed": "Booking Confirmed!",
+    "we_will_contact": "Our team will contact you to confirm the appointment."
+  },
+  "profile": {
+    "title": "My Profile",
+    "personal_info": "Personal Information",
+    "full_name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "preferred_lang": "Preferred Language",
+    "my_cars": "My Cars",
+    "add_car": "Add a Car",
+    "car_make": "Make",
+    "car_model": "Model",
+    "car_year": "Year",
+    "car_color": "Color",
+    "car_plate": "Plate Number",
+    "save_car": "Save Car",
+    "delete_car": "Remove Car"
+  }
+}
